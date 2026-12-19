@@ -212,8 +212,7 @@ endif
 
 ifeq ($(PRODUCT_IS_AUTOMOTIVE),)
 PRODUCT_PACKAGES += \
-    LineageParts \
-    LineageSetupWizard
+    LineageParts
 endif
 
 PRODUCT_PACKAGES += \
@@ -343,7 +342,6 @@ PRODUCT_DEXPREOPT_SPEED_APPS += \
     Launcher3QuickStep \
     Settings \
     CarSystemUI \
-    NexusLauncherRelease \
     SettingsGoogle \
     SystemUIGoogle \
     SystemUI
