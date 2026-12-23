@@ -46,7 +46,7 @@ PRODUCT_COPY_FILES += \
 
 # Legal
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.hiruoslegal.url=https://github.com/hirumixx3/R8Q_7.4_mainline
+    ro.hiruoslegal.url=https://github.com/HiruOS
 
 # Media
 PRODUCT_PRODUCT_PROPERTIES += \

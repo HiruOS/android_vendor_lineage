@@ -3,7 +3,7 @@ PRODUCT_VERSION_MINOR = 0
 
 # Increase EVO Version with each major release.
 EVO_VERSION_BASE := 12.5
-EVO_BUILD_TYPE ?= Unofficial
+EVO_BUILD_TYPE ?= Official
 
 ifeq ($(EVO_BUILD_TYPE),Official)
 else ifeq ($(EVO_BUILD_TYPE),Unofficial)
@@ -29,4 +29,5 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.hiruos.build.version=$(LINEAGE_VERSION) \
     ro.hiruos.display.version=$(LINEAGE_DISPLAY_VERSION) \
     ro.hiruos.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR) \
-    ro.modversion=1.0
+    ro.modversion=1.0 \
+    evolution.updater.uri=https://raw.githubusercontent.com/HiruOS/OTA/main/builds/{device}.json
