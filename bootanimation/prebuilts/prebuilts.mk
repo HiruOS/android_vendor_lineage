@@ -23,4 +23,6 @@ PRODUCT_COPY_FILES += \
     vendor/lineage/bootanimation/prebuilts/bootanimation_aokp.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation_aokp.zip \
     vendor/lineage/bootanimation/prebuilts/bootanimation_cm.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation_cm.zip \
     vendor/lineage/bootanimation/prebuilts/bootanimation_rr.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation_rr.zip \
-    vendor/lineage/bootanimation/prebuilts/bootanimation_slim.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation_slim.zip
+    vendor/lineage/bootanimation/prebuilts/bootanimation_slim.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation_slim.zip \
+    vendor/lineage/bootanimation/prebuilts/bootanimation_prism.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation_prism.zip \
+    vendor/lineage/bootanimation/prebuilts/bootanimation_prism_dynamic.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation_prism_dynamic.zip

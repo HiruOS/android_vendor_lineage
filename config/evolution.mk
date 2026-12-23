@@ -3,7 +3,6 @@ PRODUCT_PACKAGES += \
     AppDataBackup \
     AxSandbox \
     BatteryStatsViewer \
-    EvoEgg \
     GameSpace \
     OmniJaws \
     OmniStyle \

@@ -46,7 +46,7 @@ PRODUCT_COPY_FILES += \
 
 # Legal
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.evolutionlegal.url=https://evolution-x.org/legal.php
+    ro.hiruoslegal.url=https://github.com/hirumixx3/R8Q_7.4_mainline
 
 # Media
 PRODUCT_PRODUCT_PROPERTIES += \

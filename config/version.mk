@@ -18,15 +18,15 @@ EVO_VERSION := $(EVO_VERSION_BASE)-Vanilla
 endif
 
 # Internal version
-LINEAGE_VERSION := EvolutionX-$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)-$(shell date +%Y%m%d)-$(LINEAGE_BUILD)-$(EVO_VERSION)-$(EVO_BUILD_TYPE)
+LINEAGE_VERSION := HiruOS-$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)-$(shell date +%Y%m%d)-$(LINEAGE_BUILD)-1.0-$(EVO_BUILD_TYPE)
 
 # Display version
-LINEAGE_DISPLAY_VERSION := v$(EVO_VERSION)-$(shell date +%Y%m%d)
+LINEAGE_DISPLAY_VERSION := v1.0-$(shell date +%Y%m%d)
 
-# Evolution X version properties
+# HiruOS version properties
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.evolution.build.type=$(EVO_BUILD_TYPE) \
-    ro.evolution.build.version=$(LINEAGE_VERSION) \
-    ro.evolution.display.version=$(LINEAGE_DISPLAY_VERSION) \
-    ro.evolution.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR) \
-    ro.modversion=$(EVO_VERSION)
+    ro.hiruos.build.type=$(EVO_BUILD_TYPE) \
+    ro.hiruos.build.version=$(LINEAGE_VERSION) \
+    ro.hiruos.display.version=$(LINEAGE_DISPLAY_VERSION) \
+    ro.hiruos.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR) \
+    ro.modversion=1.0

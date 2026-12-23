@@ -5,6 +5,16 @@ PRODUCT_SIZE := full
 
 # Apps
 PRODUCT_PACKAGES += \
+    DeskClock \
+    DocumentsUI \
+    Jelly \
+    AudioFX \
+    ThemeStore \
+    Glimpse \
+    Recorder \
+    Etar \
+    Twelve \
+    Camelot \
     Profiles \
     Seedvault
 
