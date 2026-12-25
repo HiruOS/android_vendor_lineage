@@ -339,7 +339,7 @@ endif
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     AxSandbox \
     GameSpace \
-    Launcher3QuickStep \
+    Launcher3QuickStepHirumisu \
     Settings \
     CarSystemUI \
     SettingsGoogle \
